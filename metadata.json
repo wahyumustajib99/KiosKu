@@ -1,0 +1,6 @@
+{
+  "name": "KiosKu",
+  "description": "Aplikasi manajemen stok barang dan laporan transaksi harian otomatis dengan desain modern biru muda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
